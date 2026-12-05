@@ -79,14 +79,17 @@ Open to discussions on Machine Learning, Deep Learning, PERN Stack, and AI appli
 <br>
 
 # Let's Connect
+<a href="https://www.linkedin.com/in/ds-manoj-a67418327/">
+  LinkedIn
+</a>
 
-<p align="center">
-<a href="" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="dsmanoj" height="40" width="52" /></a>
-<a href="" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dsmanoj" height="40" width="52" /></a>
-<a href="" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="dsmanoj" height="40" width="52" /></a>
-<a href="" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dsmanoj" height="40" width="52" /></a>
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dsmanoj" height="40" width="52" /></a>
-</p>
+<a href="https://github.com/Manoj-DharmaLingam">
+  GitHub
+</a>
+
+<a href="https://leetcode.com/u/dsmanoj190/">
+  LeetCode
+</a>
 
 
 <p  align="center">
